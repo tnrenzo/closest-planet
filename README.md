@@ -4,7 +4,7 @@
 
 This script:
 1. Fetches heliocentric positions for all 8 planets, from 2023-02-25 to 2187-12-01.
-2. Calculates the distance between every pair of planets for every day (in the ecliptic plane, X/Y only).
+2. Calculates the distance between every pair of planets for every day (X/Y/Z).
 3. Averages those distances and finds each planet's closest neighbour.
 
 ## Usage
